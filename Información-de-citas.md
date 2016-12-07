@@ -1,6 +1,7 @@
 ## Ver toda la lista de citas(GET)
 
-> Se debe estar logeado para esta peticion
+> Se debe estar logeado para esta petición
+
 Parametros:
 ```
 { }
