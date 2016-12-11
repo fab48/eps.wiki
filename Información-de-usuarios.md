@@ -38,3 +38,18 @@ Dirección:
 ```
 http://direccion_ip/api/v1/doctors
 ```
+
+## Ver la información de un doctor especifico (PETICIÓN GET)
+
+> Se debe estar logeado para esta petición
+
+Parámetros:
+```
+{
+  id: Identificador del doctor(Diferente de la licencia y el documento)
+}
+```
+Dirección:
+```
+http://direccion_ip/api/v1/doctors/:id
+```
