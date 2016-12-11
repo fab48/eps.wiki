@@ -53,3 +53,20 @@ Dirección:
 ```
 http://direccion_ip/api/v1/doctors/:id
 ```
+Salida:
+```
+{
+  "id":20,
+  "speciality":"GENERAL",
+  "medical_license":"123321",
+  "schedule":"7 AM - 4 PM",
+  "worked_days":["LUNES","MIERCOLES","VIERNES"],
+  "user": {
+            "name":"Carlos",
+            "last_name":"Moreno",
+            "document":"1000",
+            "birthdate":"1990-12-12T00:00:00.000Z",
+            "gender":"MALE","phone":"5555555"
+          }
+}
+```
