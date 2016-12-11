@@ -66,7 +66,8 @@ Salida:
             "last_name":"Moreno",
             "document":"1000",
             "birthdate":"1990-12-12T00:00:00.000Z",
-            "gender":"MALE","phone":"5555555"
+            "gender":"MALE",
+            "phone":"5555555"
           }
 }
 ```
