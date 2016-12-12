@@ -10,7 +10,22 @@ Parametros:
   last_name: last_name,
   gender: gender,
   birthdate: birthdate,
-  phone: phone
+  phone: phone,
+  aditional_information: { 
+                           blood_type: 'O+', 
+                           civil_status: "soltero", 
+                           occupation: "PROFESOR", live_with: ["vive con 1", "vive con 2"], 
+                           religion: "religion", 
+                           companion: "ESPOSA", 
+                           place_of_birth: "Lugar de nacimiento",     
+                           state: "DEPARTAMENTO", 
+                           municipality: "MUNICIPIO", 
+                           city: "CIUDAD", 
+                           address: "DIIRECCION", 
+                           cellphone: "3124444444", 
+                           ethnicity: "ETNIA", 
+                           education_level: "NIVEL DE EDUCACION"
+                          }
 }
 ```
 Dirección:
