@@ -71,3 +71,32 @@ Dirección:
 ```
 http://direccion_ip/api/v1/auth/
 ```
+
+## Registro para un acudiente(PETICION POST)
+
+Parametros:
+
+```
+{ 
+  document: "321321", 
+  name: "Juan", 
+  last_name: "Perez", 
+  address: "Avenida siempre viva 123", 
+  relationship: "ESPOSA",  
+  phone: "3333333"
+  user: Id del usuario al que se quiere relacionar el acudiente
+}
+```
+
+Dirección
+```
+http://direccionIp/api/v1/attendants
+```
+
+Salida 
+```
+{
+  "status":"ok",
+  "message":"Acudiente registrado exitosamente"
+}
+```
