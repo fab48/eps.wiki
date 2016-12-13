@@ -1,4 +1,4 @@
-## Crear una nueva historia
+## Crear una nueva historia(POST)
 
 params
 ```
@@ -30,5 +30,37 @@ Error:
 {
   status: "error", 
   message: "La historia no pudo ser creada" 
+}
+```
+
+## Ver una historia clinica(GET)
+
+Parametros
+```
+{ id: Identificador de la historia clinica }
+```
+
+Dirección
+```
+http://direccionIp/api/v1/histories/:id
+```
+
+Salida:
+```
+{
+  "id": Identificador de la historia,
+  "valuation_format":{
+                       "key1":"val1",
+                       "key2":"val2"
+                      },
+  "evolution_format":{
+                       "key1":"val1",
+                       "key2":"val2"
+                      },
+  "format_not_pos":{
+                     "key1":"val1",
+                     "key2":"val2"
+                   },
+  "user_id": Identificador del usuario al que pertenece la historia
 }
 ```
