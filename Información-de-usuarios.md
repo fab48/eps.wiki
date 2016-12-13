@@ -110,3 +110,51 @@ Salida:
           }
 }
 ```
+
+## Ver la lista de todos los pacientes(GET)
+
+Parametros:
+```
+{ }
+```
+Dirección
+```
+http://direccion_ip/api/v1/patients
+```
+Salida:
+```
+{"patients":
+            [
+              {
+                "id":34,
+                "name":"Carlos",
+                "last_name":"Moreno",
+                "document":"548",
+                "birthdate":"1992-12-12T00:00:00.000Z",
+                "gender":"MALE",
+                "phone":"5555555",
+                "type":"Patient"
+              },
+              {
+                "id":35,
+                "name":"Carlos",
+                "last_name":"Moreno",
+                "document":"134",
+                "birthdate":"1992-12-12T00:00:00.000Z",
+                "gender":"MALE",
+                "phone":"5555555",
+                "type":"Patient"
+              },
+              {
+                "id":36,
+                "name":"Carlos",
+                "last_name":"Moreno",
+                "document":"750",
+                "birthdate":"1992-12-12T00:00:00.000Z",
+                "gender":"MALE",
+                "phone":"5555555",
+                "type":"Patient"
+              }
+             ]
+}
+```
