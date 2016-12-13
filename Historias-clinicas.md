@@ -64,3 +64,53 @@ Salida:
   "user_id": Identificador del usuario al que pertenece la historia
 }
 ```
+
+## Ver todas las historias de un paciente(GET)
+
+Parametros:
+```
+{ id: Identificador del usuario }
+```
+Dirección
+```
+http://direccionIp/api/v1/histories_patients/:id
+```
+Salida
+```
+{
+  "histories":[
+                {
+                  "id":20,
+                  "valuation_format":{
+                                       "key1":"val1",
+                                       "key2":"val2"
+                                     },
+                  "evolution_format":{
+                                       "key1":"val1",
+                                       "key2":"val2"
+                                     },
+                  "format_not_pos":{
+                                     "key1":"val1",
+                                     "key2":"val2"
+                                   },
+                  "user_id":112
+                },
+                {
+                  "id":21,
+                  "valuation_format":{
+                                       "key1":"val1",
+                                       "key2":"val2"
+                                     },
+                  "evolution_format":{
+                                       "key1":"val1",
+                                       "key2":"val2"
+                                     },
+                  "format_not_pos":{
+                                     "key1":"val1",
+                                     "key2":"val2"
+                                   },
+                  "user_id":112
+                }
+              ]
+}
+```
