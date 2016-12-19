@@ -1,4 +1,4 @@
-## Para pagar un valor x a de una cita
+## Para pagar un valor x a de una cita(POST)
 
 Parámetros:
 ```
