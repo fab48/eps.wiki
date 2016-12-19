@@ -26,10 +26,8 @@ Dirección:
 ```
 http://direccion_ip/api/v1/users/:id
 ```
-
-# DOCTORES
-
 ***
+# DOCTORES
 
 ## Ver la lista de doctores(GET)
 
@@ -115,9 +113,8 @@ Salida:
           }
 }
 ```
-# PACIENTES
-
 ***
+# PACIENTES
 
 ## Ver la lista de todos los pacientes(GET)
 
