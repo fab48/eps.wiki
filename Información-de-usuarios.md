@@ -27,6 +27,10 @@ Dirección:
 http://direccion_ip/api/v1/users/:id
 ```
 
+# DOCTORES
+
+***
+
 ## Ver la lista de doctores(GET)
 
 > Se debe estar logeado para esta peticion
@@ -111,6 +115,9 @@ Salida:
           }
 }
 ```
+# PACIENTES
+
+***
 
 ## Ver la lista de todos los pacientes(GET)
 
