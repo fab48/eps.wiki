@@ -4,16 +4,35 @@
 
 ```
 {
-  patient_id: patient_id,
-  doctor_id: doctor_id,⋅
+  patient_id: patient.id,
+  doctor_id: doctor.id,
   date_cite: "2016-12-12 10:00",
-  authorized: boolean(true o false)
+  end_cite: "2016-12-12 10:20",
+  authorized: booleano,
+  valuation: booleano
 }
 ```
 Dirección:
 ```
 http://direccion_ip/api/v1/cites
 ```
+
+Salida exitosa
+```
+{ 
+  status: "ok", 
+  message: "cita registrada exitosamente" 
+}
+```
+Salida por error
+```
+{
+  status: "error", 
+  message: "la cita no pudo ser asignada" 
+}
+```
+
+***
 
 ## Crear servicio(POST)
 
