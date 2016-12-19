@@ -1,3 +1,4 @@
+# USUARIOS
 ## Ver toda la lista de usuarios(GET)
 
 > Se debe estar logeado para esta peticion
